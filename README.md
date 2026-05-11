@@ -101,4 +101,114 @@ That's it — you're ready to generate.
 
 ### Text-to-World
 
-1. C
+1. Create a **Marble T2W** node from the MarbleXnuke menu
+2. Type a prompt describing the world you want (`"a foggy cyberpunk alley at dawn"`)
+3. Click **Generate World**
+4. The Gaussian Splat loads automatically into a `GeoImport` node
+5. Select the `GeoImport`, press **V** to view, then **Tab** to enter 3D
+
+### Image-to-World
+
+1. Connect an image to the **Marble I2W** node input
+2. Optionally add a guidance prompt
+3. Click **Generate World**
+4. View the same way — select `GeoImport`, **V**, **Tab**
+
+### Multi-Image / Reconstruct
+
+1. Set **Image Mode** to `Multi-Image` or `Reconstruct`
+2. Connect up to 4 images to the node inputs
+3. Set azimuth angles per view
+4. Generate and explore
+
+---
+
+## File structure
+
+```
+Marble-x-Nuke/
+├── MarbleXnuke/
+│   ├── init.py              # Plugin path registration
+│   ├── menu.py              # Nuke menu entries
+│   └── Python/
+│       ├── marble_common.py # API client, SPZ decoder, shared utilities
+│       ├── marble_t2w.py    # Text-to-World node
+│       ├── marble_i2w.py    # Image-to-World node
+│       ├── marble_list.py   # World browser node
+│       ├── marble_splat.py  # Splat viewer node
+│       └── MarbleXnuke/
+│           ├── Logo.png     # Menu icons (multiple sizes)
+│           └── __init__.py
+├── docs/                    # Banner, logos, demo GIF
+├── LICENSE                  # MIT
+└── README.md
+```
+
+---
+
+## Requirements
+
+- **Nuke 17+** — Commercial, Indie, or Non-Commercial
+- **World Labs API key** — [get one here](https://platform.worldlabs.ai/apiKeys)
+- **No external Python packages** — falls back to `urllib` if `requests` isn't available
+
+---
+
+## Troubleshooting
+
+| Problem | Solution |
+|---------|----------|
+| Buttons don't respond | Delete the node and recreate it from the menu |
+| No splat after generation | Click **View Splats in 3D** to retry the download |
+| Write permission error | Change the **Output Directory** to a writable path |
+| API key not working | Verify it at [platform.worldlabs.ai](https://platform.worldlabs.ai) |
+| Splat too heavy | Switch resolution to `500k` or `100k` in the node |
+
+---
+
+## Roadmap
+
+- [ ] Batch generation from a CSV of prompts
+- [ ] Direct projection setup on `GeoImport` (camera-aligned)
+- [ ] Snapshot-to-USD export
+- [ ] OCIO color management for image inputs
+
+Have an idea? [Open an issue](../../issues) or ping me on LinkedIn.
+
+---
+
+## Contributing
+
+PRs and issues welcome. If you ship a plate built with Marble x Nuke, I'd love to see it — tag me on LinkedIn.
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE) — free to use, modify, and ship in commercial work.
+
+---
+
+## Credits
+
+- **[World Labs](https://worldlabs.ai)** — the Marble API that makes this possible
+- **[Foundry](https://www.foundry.com/products/nuke)** — for Nuke, the compositing standard
+- Built and maintained by **SINAI R&D**
+
+---
+
+## About the author
+
+**SINAI R&D** explores the intersection of AI, 3D, and audiovisual production — building tools that bring generative pipelines into the hands of working VFX artists.
+
+<a href="https://www.linkedin.com/in/patrick-crucke/"><img src="https://img.shields.io/badge/LinkedIn-Patrick%20Crucke-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
+If this project saved you time, a ⭐ on the repo and a like on the [launch post](https://www.linkedin.com/in/patrick-crucke/) go a long way.
+
+---
+
+<div align="center">
+
+*Marble x Nuke — open source VFX tooling, made with care.*
+
+</div>
