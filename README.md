@@ -14,6 +14,7 @@
 
 <img src="docs/hero.jpeg" alt="Marble x Nuke hero" width="820"/>
 > 📬 **Building AI × VFX pipeline tools.** Follow along and get new tools + breakdowns first → [Patrick Crucke on LinkedIn](https://www.linkedin.com/in/patrick-crucke/)
+> 
 </div>
 
 ---
