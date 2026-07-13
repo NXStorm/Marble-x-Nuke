@@ -4,6 +4,8 @@
 
 # Marble x Nuke
 
+> 📬 **Building AI × VFX pipeline tools.** Follow along and get new tools + breakdowns first → [Patrick Crucke on LinkedIn](https://www.linkedin.com/in/patrick-crucke/)
+
 ### Generate AI-powered 3D worlds and view them as Gaussian Splats — directly inside Nuke 17+.
 
 [![Nuke 17+](https://img.shields.io/badge/Nuke-17%2B-FFC72C?style=flat-square&logo=foundry&logoColor=black)](https://www.foundry.com/products/nuke)
@@ -199,7 +201,7 @@ Released under the [MIT License](LICENSE) — free to use, modify, and ship in c
 
 ## About the author
 
-**SINAI R&D** explores the intersection of AI, 3D, and audiovisual production — building tools that bring generative pipelines into the hands of working VFX artists.
+**Patrick Cruck** explores the intersection of AI, 3D, and audiovisual production — building tools that bring generative pipelines into the hands of working VFX artists.
 
 <a href="https://www.linkedin.com/in/patrick-crucke/"><img src="https://img.shields.io/badge/LinkedIn-Patrick%20Crucke-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
