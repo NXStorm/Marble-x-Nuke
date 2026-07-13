@@ -4,8 +4,6 @@
 
 # Marble x Nuke
 
-> 📬 **Building AI × VFX pipeline tools.** Follow along and get new tools + breakdowns first → [Patrick Crucke on LinkedIn](https://www.linkedin.com/in/patrick-crucke/)
-
 ### Generate AI-powered 3D worlds and view them as Gaussian Splats — directly inside Nuke 17+.
 
 [![Nuke 17+](https://img.shields.io/badge/Nuke-17%2B-FFC72C?style=flat-square&logo=foundry&logoColor=black)](https://www.foundry.com/products/nuke)
@@ -15,7 +13,7 @@
 [![World Labs API](https://img.shields.io/badge/World%20Labs-Marble%20API-7c3aed?style=flat-square)](https://platform.worldlabs.ai)
 
 <img src="docs/hero.jpeg" alt="Marble x Nuke hero" width="820"/>
-
+> 📬 **Building AI × VFX pipeline tools.** Follow along and get new tools + breakdowns first → [Patrick Crucke on LinkedIn](https://www.linkedin.com/in/patrick-crucke/)
 </div>
 
 ---
