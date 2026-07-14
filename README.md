@@ -4,7 +4,7 @@
 
 # Marble x Nuke
 
-### Generate AI-powered 3D worlds and view them as Gaussian Splats — directly inside Nuke 17+.
+### Generate AI-powered 3D worlds and view them as Gaussian Splats, directly inside Nuke 17+.
 
 [![Nuke 17+](https://img.shields.io/badge/Nuke-17%2B-FFC72C?style=flat-square&logo=foundry&logoColor=black)](https://www.foundry.com/products/nuke)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
@@ -26,7 +26,7 @@
 
 ![Marble x Nuke demo](docs/demo.gif)
 
-*HD demo video available in the [latest release](../../releases/latest).*
+*Full HD walkthrough on the [launch post](https://www.linkedin.com/in/patrick-crucke/).*
 
 </div>
 
@@ -34,13 +34,13 @@
 
 ## What it does
 
-**Marble x Nuke** is a native Nuke 17+ integration of the [World Labs Marble API](https://platform.worldlabs.ai). It lets compositors and VFX artists generate AI 3D worlds from text prompts or images, then immediately load the resulting Gaussian Splats as `.PLY` point clouds into Nuke's 3D viewport via `GeoImport` — no leaving the compositing app, no plugins to install, no external dependencies.
+**Marble x Nuke** is a native Nuke 17+ integration of the [World Labs Marble API](https://platform.worldlabs.ai). It lets compositors and VFX artists generate AI 3D worlds from text prompts or images, then immediately load the resulting Gaussian Splats as `.PLY` point clouds into Nuke's 3D viewport via `GeoImport`. No leaving the compositing app, no plugins to install, no external dependencies.
 
-It bridges generative 3D and the most widely used compositing software on the planet — and it works on **Nuke Non-Commercial** too.
+It bridges generative 3D and the most widely used compositing software on the planet, and it works on **Nuke Non-Commercial** too.
 
 ## Why it matters
 
-Building set extensions, previs environments, or 3D backplates from scratch is slow. With Marble x Nuke, a one-line prompt becomes a navigable Gaussian Splat world inside Nuke's viewer in under a minute. The same loop works from a still image, a clean plate, or a set of reference photos — the result is a 3D world you can project, frame, and composite against.
+Building set extensions, previs environments, or 3D backplates from scratch is slow. With Marble x Nuke, a one-line prompt becomes a navigable Gaussian Splat world inside Nuke's viewer in under a minute. The same loop works from a still image, a clean plate, or a set of reference photos. The result is a 3D world you can project, frame, and composite against.
 
 ## Nodes
 
@@ -49,8 +49,8 @@ Building set extensions, previs environments, or 3D backplates from scratch is s
 <th width="22%">Node</th>
 <th>What it does</th>
 </tr>
-<tr><td><b>Marble T2W</b></td><td>Text-to-World — describe a scene, get a 3D world.</td></tr>
-<tr><td><b>Marble I2W</b></td><td>Image-to-World — single image, multi-image, or full reconstruction from up to 4 views.</td></tr>
+<tr><td><b>Marble T2W</b></td><td>Text-to-World. Describe a scene, get a 3D world.</td></tr>
+<tr><td><b>Marble I2W</b></td><td>Image-to-World: single image, multi-image, or full reconstruction from up to 4 views.</td></tr>
 <tr><td><b>Marble List</b></td><td>Browse, manage, and delete your generated worlds.</td></tr>
 <tr><td><b>Marble Splats</b></td><td>Download and view Gaussian Splats from any world as PLY.</td></tr>
 </table>
@@ -59,12 +59,12 @@ Building set extensions, previs environments, or 3D backplates from scratch is s
 
 - 🌍 **One-click world generation** from text prompts or images
 - ⚡ **Automatic Gaussian Splat download** in PLY format right after generation
-- 🎬 **Auto `GeoImport`** node creation — select the node, press **V**, then **Tab** to enter 3D
-- 🔧 **Built-in SPZ → PLY converter** — no external Python packages required
-- 🖼️ **Multi-image & Reconstruct modes** — feed up to 4 views with azimuth control
-- 🎚️ **Configurable splat resolution** — full, 500k, or 100k points
+- 🎬 **Auto `GeoImport`** node creation: select the node, press **V**, then **Tab** to enter 3D
+- 🔧 **Built-in SPZ to PLY converter**, no external Python packages required
+- 🖼️ **Multi-image & Reconstruct modes**: feed up to 4 views with azimuth control
+- 🎚️ **Configurable splat resolution**: full, 500k, or 100k points
 - 🆓 **Works with Nuke Non-Commercial**
-- 🔐 **Local API key storage** — your key never leaves your machine
+- 🔐 **Local API key storage**: your key never leaves your machine
 
 ---
 
@@ -95,7 +95,7 @@ nuke.pluginAddPath(os.path.join(os.path.expanduser("~/.nuke"), "MarbleXnuke"))
 2. In Nuke, create any **Marble** node from the **MarbleXnuke** toolbar menu
 3. Paste your key and click **Save API Key**
 
-That's it — you're ready to generate.
+That's it, you're ready to generate.
 
 ---
 
@@ -114,7 +114,7 @@ That's it — you're ready to generate.
 1. Connect an image to the **Marble I2W** node input
 2. Optionally add a guidance prompt
 3. Click **Generate World**
-4. View the same way — select `GeoImport`, **V**, **Tab**
+4. View the same way: select `GeoImport`, **V**, **Tab**
 
 ### Multi-Image / Reconstruct
 
@@ -150,9 +150,9 @@ Marble-x-Nuke/
 
 ## Requirements
 
-- **Nuke 17+** — Commercial, Indie, or Non-Commercial
-- **World Labs API key** — [get one here](https://platform.worldlabs.ai/apiKeys)
-- **No external Python packages** — falls back to `urllib` if `requests` isn't available
+- **Nuke 17+** (Commercial, Indie, or Non-Commercial)
+- **World Labs API key** ([get one here](https://platform.worldlabs.ai/apiKeys))
+- **No external Python packages**: falls back to `urllib` if `requests` isn't available
 
 ---
 
@@ -181,27 +181,35 @@ Have an idea? [Open an issue](../../issues) or ping me on LinkedIn.
 
 ## Contributing
 
-PRs and issues welcome. If you ship a plate built with Marble x Nuke, I'd love to see it — tag me on LinkedIn.
+PRs and issues welcome. If you ship a plate built with Marble x Nuke, I'd love to see it. Tag me on LinkedIn.
 
 ---
 
 ## License
 
-Released under the [MIT License](LICENSE) — free to use, modify, and ship in commercial work.
+Released under the [MIT License](LICENSE). Free to use, modify, and ship in commercial work.
+
+The MIT license covers **this plugin's source code only**. The 3D worlds you generate are **Output of the World Labs Marble API**, governed by [World Labs' Terms of Service](https://www.worldlabs.ai/terms-of-service) and your account tier. Commercial use of generated worlds requires an eligible (paid) World Labs plan.
+
+---
+
+## Disclaimer
+
+Marble x Nuke is an independent, community-built integration. It is **not affiliated with, endorsed by, or sponsored by World Labs or Foundry**. "Marble", "World Labs", and "Nuke" are trademarks of their respective owners, used here for identification purposes only. You bring your own API key; the plugin runs locally and never uploads, stores, or redistributes your generated worlds.
 
 ---
 
 ## Credits
 
-- **[World Labs](https://worldlabs.ai)** — the Marble API that makes this possible
-- **[Foundry](https://www.foundry.com/products/nuke)** — for Nuke, the compositing standard
+- **[World Labs](https://worldlabs.ai)**: the Marble API that makes this possible
+- **[Foundry](https://www.foundry.com/products/nuke)**: for Nuke, the compositing standard
 - Built and maintained by **SINAI R&D**
 
 ---
 
 ## About the author
 
-**Patrick Cruck** explores the intersection of AI, 3D, and audiovisual production — building tools that bring generative pipelines into the hands of working VFX artists.
+**Patrick Crucke** explores the intersection of AI, 3D, and audiovisual production, building tools that bring generative pipelines into the hands of working VFX artists.
 
 <a href="https://www.linkedin.com/in/patrick-crucke/"><img src="https://img.shields.io/badge/LinkedIn-Patrick%20Crucke-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
@@ -211,6 +219,6 @@ If this project saved you time, a ⭐ on the repo and a like on the [launch post
 
 <div align="center">
 
-*Marble x Nuke — open source VFX tooling, made with care.*
+*Marble x Nuke. Open source VFX tooling, made with care.*
 
 </div>
